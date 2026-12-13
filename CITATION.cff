@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these macros in published work, please cite them as below."
+title: "SEM-BSE Oxide Analysis macros for Fiji/ImageJ"
+abstract: "Fiji/ImageJ macros for measuring oxide content, porosity and thickness of thermal-spray coatings from SEM-BSE cross-section images."
+type: software
+authors:
+  - family-names: "Özcan"
+    given-names: "Atakan"
+    affiliation: "RWTH Aachen University"
+version: "1.0.0"
+doi: "10.5281/zenodo.25164965"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/atakanoezcan07/sem-bse-oxide-analysis-fiji"
+keywords:
+  - Fiji
+  - ImageJ
+  - SEM
+  - BSE
+  - thermal spray
+  - oxide content
